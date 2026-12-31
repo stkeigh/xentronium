@@ -1,8 +1,14 @@
 # xentronium
 
-Top-level umbrella crate for [Xentronium](https://github.com/stkeigh/xentronium), a unified zero-dependency, `no_std`-compatible Rust foundation suite built with `#![forbid(unsafe_code)]`.
+Top-level umbrella crate for [Xentronium](https://github.com/stkeigh/xentronium), a unified zero-dependency Rust foundation suite built with `#![forbid(unsafe_code)]`.
 
-This crate re-exports `xtrn-core` as `xentronium::core`.
+Default builds remain strictly `#![no_std]` and re-export `xtrn-core` as `xentronium::core`. Enable opt-in features to pull in Wave 1 crates:
+
+- `crypto` — re-exports `xtrn-crypto` as `xentronium::crypto`
+- `syntax` — re-exports `xtrn-syntax` as `xentronium::syntax` (implies `crypto`)
+- `cas` — re-exports `xtrn-cas` as `xentronium::cas` (implies `crypto`)
+- `graph` — re-exports `xtrn-graph` as `xentronium::graph` (implies `crypto`, `syntax`, `cas`)
+- `full` — enables all Wave 1 features
 
 ## License
 

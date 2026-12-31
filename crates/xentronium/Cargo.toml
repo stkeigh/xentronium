@@ -3,14 +3,26 @@ name = "xentronium"
 version = "0.1.0"
 edition.workspace = true
 license.workspace = true
-description = "Unified zero-dependency no_std Rust foundation umbrella crate"
+description = "Unified zero-dependency Rust foundation umbrella crate"
 repository.workspace = true
 readme = "README.md"
 keywords = ["no-std", "foundation", "zero-dependency", "xentronium"]
 categories = ["no-std", "development-tools"]
 
+[features]
+default = []
+crypto = ["dep:xtrn-crypto"]
+syntax = ["crypto", "dep:xtrn-syntax"]
+cas = ["crypto", "dep:xtrn-cas"]
+graph = ["crypto", "syntax", "cas", "dep:xtrn-graph"]
+full = ["crypto", "syntax", "cas", "graph"]
+
 [dependencies]
 xtrn-core = { version = "0.1.0", path = "../xtrn-core" }
+xtrn-crypto = { version = "0.1.0", path = "../xtrn-crypto", optional = true }
+xtrn-syntax = { version = "0.1.0", path = "../xtrn-syntax", optional = true }
+xtrn-cas = { version = "0.1.0", path = "../xtrn-cas", optional = true }
+xtrn-graph = { version = "0.1.0", path = "../xtrn-graph", optional = true }
 
 [lints]
 workspace = true

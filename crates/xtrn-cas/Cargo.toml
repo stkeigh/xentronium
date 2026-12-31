@@ -1,0 +1,13 @@
+[package]
+name = "xtrn-cas"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Zero-dependency content-addressed store, CDC, LZ77, IBLT, LSM, and RAID-6 WAL lifted from interlinked"
+
+[dependencies]
+xtrn-crypto = { version = "0.1.0", path = "../xtrn-crypto" }
+
+[lints]
+workspace = true
