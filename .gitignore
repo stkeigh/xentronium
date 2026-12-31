@@ -1,0 +1,15 @@
+# Rust / Cargo
+/target
+Cargo.lock
+
+# IDEs & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

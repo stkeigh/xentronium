@@ -1,0 +1,12 @@
+[package]
+name = "xtrn-crypto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Zero-dependency safe Rust cryptography primitives (SHA, BLAKE/KDF, AEAD, Ed25519, Shamir, PQ hybrid) lifted from interlinked"
+
+[dependencies]
+
+[lints]
+workspace = true

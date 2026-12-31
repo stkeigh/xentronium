@@ -1,0 +1,15 @@
+[package]
+name = "xtrn-graph"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Zero-dependency commit/DAG graph, lanes, layers, oplog, topology, and unbraid lifted from interlinked"
+
+[dependencies]
+xtrn-crypto = { version = "0.1.0", path = "../xtrn-crypto" }
+xtrn-cas = { version = "0.1.0", path = "../xtrn-cas" }
+xtrn-syntax = { version = "0.1.0", path = "../xtrn-syntax" }
+
+[lints]
+workspace = true
