@@ -15,6 +15,13 @@ members = [
     "crates/xtrn-codegen",
     "crates/xtrn-linker",
     "crates/xtrn-workspace",
+    "crates/xtrn-identity",
+    "crates/xtrn-interlinked-core",
+    "crates/xtrn-mesh-auth",
+    "crates/xtrn-mesh",
+    "crates/xtrn-gates",
+    "crates/xtrn-policy",
+    "crates/xtrn-base",
     "crates/xentronium",
 ]
 resolver = "3"
