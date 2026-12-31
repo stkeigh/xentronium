@@ -21,4 +21,9 @@ cargo clippy --workspace --all-targets -- -D warnings
 
 ## License
 
-Licensed under the [MIT License](LICENSE).
+Dual-licensed under either of:
+
+- [MIT License](LICENSE-MIT)
+- [Apache License, Version 2.0](LICENSE-APACHE)
+
+at your option.
