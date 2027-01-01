@@ -1,0 +1,13 @@
+[package]
+name = "xtrn-mesh-auth"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+xtrn-interlinked-core = { version = "0.1.0", path = "../xtrn-interlinked-core" }
+xtrn-crypto = { version = "0.1.0", path = "../xtrn-crypto" }
+xtrn-identity = { version = "0.1.0", path = "../xtrn-identity" }
+
+[lints]
+workspace = true

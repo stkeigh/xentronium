@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "xtrn-bcast"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+xtrn-lexer = { version = "0.1.0", path = "../xtrn-lexer" }
+xtrn-rvsdg = { version = "0.1.0", path = "../xtrn-rvsdg" }
+xtrn-syntax-soa = { version = "0.1.0", path = "../xtrn-syntax-soa" }
+
+[lints]
+workspace = true
