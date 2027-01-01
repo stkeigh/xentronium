@@ -163,7 +163,7 @@ pub(crate) fn collect_unquoted_output_redirects(input: &str) -> Vec<String> {
             continue;
         }
         if ch == '"' && !in_sq {
-            in_dq = !in_sq && !in_dq;
+            in_dq = !in_dq;
             i += 1;
             continue;
         }
